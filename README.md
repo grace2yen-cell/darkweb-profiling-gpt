@@ -1,4 +1,4 @@
-# darkweb_llm
+# darkweb-profiling-gpt
 
 > 학습 없이(zero-shot) LLM 프롬프트만으로 다크웹 사용자 성향을 Topic–Intent–Tone 3차원으로 분석하는 2단계 파이프라인.
 
