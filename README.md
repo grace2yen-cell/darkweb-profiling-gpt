@@ -185,5 +185,5 @@ python src/26_e2_self_consistency_by_conf.py  # + conf 구간별 일관성
 ## 참고문헌
 
 1. Jin et al., *DarkBERT: A Language Model for the Dark Side of the Internet*, ACL 2023.
-2. Alshahrani et al., *Shedding New Light on the Language of the Dark Web*, arXiv:2204.06885, 2022.
+2. Jin et al., *Shedding New Light on the Language of the Dark Web*, NAACL 2022.
 3. Manolache et al., *VeriDark: A Large-Scale Benchmark for Authorship Verification on the Dark Web*, NeurIPS 2022.
