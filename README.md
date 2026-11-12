@@ -1,7 +1,5 @@
 # darkweb_llm
 
-> **관련 논문**: 프롬프트 기반 다크웹 성향 분석 (Prompt-based Behavioral Profiling for Dark Web Texts)
-> 이예은, 배유민, 신건윤 — 한경국립대학교 정보보안전공
 > 학습 없이(zero/few-shot) LLM 프롬프트만으로 다크웹 사용자 성향을 Topic–Intent–Tone 3차원으로 분석하는 2단계 파이프라인.
 
 ## 개요
