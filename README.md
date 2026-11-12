@@ -174,8 +174,8 @@ python src/26_e2_self_consistency_by_conf.py  # + conf 구간별 일관성
 @inproceedings{lee2026darkwebprofiling,
   title     = {프롬프트 기반 다크웹 성향 분석},
   author    = {이예은 and 배유민 and 신건윤},
-  booktitle = {TODO: 학술대회명},
-  year      = {TODO}
+  booktitle = {KIIS},
+  year      = {2025}
 }
 ```
 
