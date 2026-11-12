@@ -1,0 +1,21 @@
+# 가상환경 / IDE
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# 비밀 정보
+.env
+
+# 원본 데이터와 중간 산출물 (용량이 크고 다크웹 게시글 원문이 들어 있음)
+data/
+data_csv/
+results/**/*.csv
+*_checkpoint.csv
+
+# 로컬 경로가 찍힌 실행 화면 캡처 / 로그
+imges/
+results/E1/tau 값 결과.png
+results/val/self-consistency 분석 결과.txt
