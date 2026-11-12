@@ -1,6 +1,6 @@
 # darkweb_llm
 
-> 학습 없이(zero/few-shot) LLM 프롬프트만으로 다크웹 사용자 성향을 Topic–Intent–Tone 3차원으로 분석하는 2단계 파이프라인.
+> 학습 없이(zero-shot) LLM 프롬프트만으로 다크웹 사용자 성향을 Topic–Intent–Tone 3차원으로 분석하는 2단계 파이프라인.
 
 ## 개요
 
@@ -25,7 +25,8 @@
 | 전처리 | URL, IP, 지갑 주소, PGP 블록을 `<URL>`, `<IP>`, `<WALLET>`, `<PGP>`로 마스킹 (`src/common.py`) |
 | E1 프롬프트 | 문체만 근거로 판단하고 식별자 사용 금지, `{"same": true/false/"unknown", "confidence": 0-100}` JSON 출력 |
 | E2 프롬프트 | 식별자 사용 금지, `{"topic", "intent", "tone", "confidence": 0-100, "evidence": [...]}` JSON 출력 |
-| E2 shot 수 | zero-shot (프롬프트에 예시 없음) |
+| shot 수 | E1, E2 모두 zero-shot (프롬프트에 예시 없음) |
+| E1 비교 구간 | 문서당 앞부분 최대 200단어 1개 구간 (K=1, `src/common.py`의 `to_snippets`) |
 | 엣지 임계값 | τ = 0.30 (val 300쌍 스윕으로 결정, 아래 결과 참고) |
 
 ### 라벨 스키마
@@ -38,9 +39,10 @@
 
 ### 사용자 프로파일 지표
 
-Topic 다양성: $H = -\sum_t p(t)\ln p(t)$ (자연로그)
+Topic 다양성: $H = -\sum_t p(t)\log_2 p(t)$ ($p(t)$: 주제 출현 확률)
 
 값이 높으면 관심 주제가 다양하고, 낮으면 특정 주제에 집중된 사용자다.
+test 결과에서는 대부분의 버킷이 H = 0이고, 글 2개의 주제가 서로 다른 버킷(17~22개)만 H = 1이다.
 
 ## 결과
 

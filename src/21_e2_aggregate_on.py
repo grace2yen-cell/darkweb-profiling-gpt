@@ -14,7 +14,7 @@ def norm(counter):
 
 def entropy(dist):
     eps = 1e-12
-    return -sum(p*math.log(p+eps) for p in dist.values())
+    return -sum(p*math.log2(p+eps) for p in dist.values())
 
 def main(inp_labels, out_csv):
     os.makedirs(os.path.dirname(out_csv), exist_ok=True)
