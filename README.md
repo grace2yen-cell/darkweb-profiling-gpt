@@ -170,10 +170,10 @@ python src/26_e2_self_consistency_by_conf.py  # + conf 구간별 일관성
 ## 인용
 
 ```bibtex
-@inproceedings{lee2026darkwebprofiling,
+@inproceedings{lee2025darkwebprofiling,
   title     = {프롬프트 기반 다크웹 성향 분석},
   author    = {이예은 and 배유민 and 신건윤},
-  booktitle = {KIIS},
+  booktitle = {한국지능시스템학회 2025 추계학술대회},
   year      = {2025}
 }
 ```
